@@ -1,0 +1,13 @@
+#VRML V2.0 utf8
+# NT3885B WDFN5x6-14L simple body model (mm)
+Transform {
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.12 0.12 0.14 shininess 0.25 }
+      }
+      geometry DEF BODY Box { size 6.000 0.700 5.000 }
+    }
+  ]
+  translation 0 0 0.400
+}
