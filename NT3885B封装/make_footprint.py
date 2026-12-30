@@ -388,6 +388,7 @@ def write_preview(p):
     ax.set_aspect("equal")
     ax.set_xlim(-bx - 1.5, bx + 1.5)
     ax.set_ylim(-by - 1.0, by + 1.0)
+    ax.invert_yaxis()   # KiCad 顶视图 +Y 向下；Matplotlib 默认 +Y 向上，需翻转
     ax.grid(True, ls=":", lw=0.3, color="0.85")
     ax.set_xticks([i * 0.5 for i in range(-6, 7)])
     ax.set_yticks([i * 0.5 for i in range(-5, 6)])
